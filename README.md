@@ -48,7 +48,7 @@ bundle exec jekyll serve --livereload
 
 Then open [http://localhost:4000/classic/](http://localhost:4000/classic/) in your browser.
 
-> **Note:** Jekyll automatically reloads content and layout edits, but any changes to `_config.yml` require restarting the server. I had to restart the container through docker a bunch of time, if you find out how I can use hot reload here, please let me know!
+**Note:** Jekyll automatically reloads content and layout edits, but any changes to `_config.yml` require restarting the server. I had to restart the container through docker a bunch of time, if you find out how I can use hot reload here, please let me know!
 
 ---
 
