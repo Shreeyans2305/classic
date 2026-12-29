@@ -1,27 +1,64 @@
-# Minimal Mistakes remote theme starter
+# Shreeyans Vichare — Portfolio (Classic)
 
-Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+![Website Preview](assets/images/preview.png)
 
-Contains basic configuration to get you a site with:
+This is my simple, classic portfolio website — live at [shreeyans2305.github.io/classic](https://shreeyans2305.github.io/classic/). I plan on adding a studio version in the future using React.
 
-- Sample posts.
-- Sample top navigation.
-- Sample author sidebar with social links.
-- Sample footer links.
-- Paginated home page.
-- Archive pages for posts grouped by year, category, and tag.
-- Sample about page.
-- Sample 404 page.
-- Site wide search.
-
-Replace sample content with your own and [configure as necessary](https://mmistakes.github.io/minimal-mistakes/docs/configuration/).
+It was inspired by surfing the internet and discovering people in research positions (I love research and want to get into it in the future!) who had their own personal websites. It was really helpful to see their work and get a sense of what they are passionate about. I hope this website is helpful to you too!
 
 ---
 
-## Troubleshooting
+## Built With
 
-If you have a question about using Jekyll, start a discussion on the [Jekyll Forum](https://talk.jekyllrb.com/) or [StackOverflow](https://stackoverflow.com/questions/tagged/jekyll). Other resources:
+- [Jekyll](https://jekyllrb.com/) (GitHub Pages compatible)
+- [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) remote theme
+- Docker Compose (for local development)
 
-- [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
-- [Setting up a Jekyll site with GitHub Pages](https://jekyllrb.com/docs/github-pages/)
-- [Configuring GitHub Metadata](https://github.com/jekyll/github-metadata/blob/master/docs/configuration.md#configuration) to work properly when developing locally and avoid `No GitHub API authentication could be found. Some fields may be missing or have incorrect data.` warnings.
+---
+
+## Running Locally
+
+### 1. Clone the repository
+
+git clone https://github.com/Shreeyans2305/classic.git
+cd classic
+
+### 2. Start the local server
+
+#### Option 1: Using Docker
+
+This repository includes a `docker-compose.yml` configured with Jekyll `4.2.2` and LiveReload:
+
+
+docker compose up
+
+
+Then open [http://localhost:4000/classic/](http://localhost:4000/classic/) in your browser.
+
+To stop the server:
+
+docker compose down
+
+#### Option 2: Using Ruby & Bundler
+
+If you have Ruby and Bundler installed locally:
+
+bundle install
+bundle exec jekyll serve --livereload
+
+Then open [http://localhost:4000/classic/](http://localhost:4000/classic/) in your browser.
+
+> **Note:** Jekyll automatically reloads content and layout edits, but any changes to `_config.yml` require restarting the server. I had to restart the container through docker a bunch of time, if you find out how I can use hot reload here, please let me know!
+
+---
+
+## Project Structure
+
+- `index.md` — Main portfolio content
+- `_config.yml` — Site metadata, theme, plugins, and author profile
+- `_includes/head/custom.html` — Custom CSS overrides
+- `_includes/masthead.html` — Navigation bar
+- `assets/images/` — Images, including `preview.png`
+- `docker-compose.yml` — Local Jekyll development environment
+
+
